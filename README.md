@@ -35,4 +35,4 @@ The notebook includes the original code and saved results. Internet access is ne
 This experiment estimates simultaneous PM2.5 concentrations rather than forecasting future pollution. Random splitting of temporally related observations does not establish future forecasting performance; chronological validation is a future improvement.
 
 ## Publication status
-Original notebook and its saved outputs are published. Original report and demo audio are not yet uploaded. Results are from the submitted project, not an independent rerun.
+Original notebook and its saved outputs are published. The [project report](Air_Quality_Complete_Report.docx) is also available. Demo audio is optional and not included. Results are from the submitted project, not an independent rerun.
